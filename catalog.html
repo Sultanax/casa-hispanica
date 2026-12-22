@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog | Biblioteca Gonzalo Sobejano</title>
+  <meta name="description" content="Search the catalog of the Biblioteca Gonzalo Sobejano at Casa Hispánica, Columbia University.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap">
+      <div class="top"><a href="https://www.columbia.edu/">COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK</a></div>
+      <a class="brand" href="index.html"><img src="images/laic-logo.png" width="577" height="152" alt="Columbia University, Department of Latin American and Iberian Cultures"></a>
+      <nav class="main" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About the library</a></li>
+          <li><a href="catalog.html" aria-current="page">Catalog</a></li>
+          <li><a href="https://laic.columbia.edu/content/events">Events<span class="ext" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://laic.columbia.edu/">LAIC department<span class="ext" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="crumbs"><div class="wrap">You are here: <a href="https://laic.columbia.edu/">Home</a> › <a href="index.html">Biblioteca Gonzalo Sobejano</a> › Catalog</div></div>
+
+  <main id="main">
+    <section class="cathead">
+      <div class="wrap">
+        <h1>Catalog</h1>
+        <p id="catintro"></p>
+
+        <form class="controls" role="search" action="catalog.html" method="get">
+          <div>
+            <label class="big" for="q">Search by title, author, publisher or year</label>
+            <input id="q" name="q" type="search" placeholder="Try Galdós, Castalia or 1927" autocomplete="off">
+          </div>
+          <div>
+            <label class="big" for="sort">Sort by</label>
+            <select id="sort" name="sort">
+              <option value="title">Title, A to Z</option>
+              <option value="author">Author, A to Z</option>
+              <option value="oldest">Year, oldest first</option>
+              <option value="newest">Year, newest first</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="chips" role="group" aria-label="Filter by year published" id="chips"></div>
+        <div class="meta"><span id="count" aria-live="polite"></span></div>
+
+        <table class="cat">
+          <thead>
+            <tr>
+              <th scope="col" style="width:44%">Title</th>
+              <th scope="col" style="width:24%">Author</th>
+              <th scope="col" style="width:22%">Publisher</th>
+              <th scope="col" style="width:10%">Year</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="empty" id="empty" hidden>No books match. Try a shorter word or choose All years.</p>
+        <nav class="pager" id="pager" aria-label="Catalog pages"></nav>
+
+        <p class="legend">Years marked <span class="est" title="Estimated">est.</span> are estimates, often the year of the first edition when the copy carries no date. A range such as 1983–2005 covers the issues or volumes of a series that the library holds.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <h2>Department of Latin American and Iberian Cultures</h2>
+        <p>Casa Hispánica<br>612 West 116th Street<br>New York, NY 10027</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="tel:2128544187">(212) 854-4187</a><br><a href="mailto:laic@columbia.edu">laic@columbia.edu</a></p>
+      </div>
+      <div>
+        <h2>More from LAIC</h2>
+        <p><a href="https://laic.columbia.edu/content/events">Events</a><br><a href="https://laic.columbia.edu/content/about-institute">The Hispanic Institute</a><br><a href="https://laic.columbia.edu/content/department-contacts">Department contacts</a></p>
+      </div>
+    </div>
+  </footer>
+  <div class="legal">
+    <div class="wrap">
+      <a class="cu" href="https://www.columbia.edu/">Columbia University</a>
+      <nav aria-label="University">
+        <a href="https://www.columbia.edu/content/copyright">©2026 Columbia University</a>
+        <a href="https://accessibility.columbia.edu">Accessibility</a>
+        <a href="https://universitypolicies.columbia.edu/content/notice-nondiscrimination">Nondiscrimination</a>
+        <a href="https://cuit.columbia.edu/content/columbia-university-website-cookie-notice">Cookie notice</a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="data/books.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
