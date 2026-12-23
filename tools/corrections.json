@@ -797,5 +797,20 @@
   "field": "year",
   "value": "Various years",
   "note": "Multi-volume set or journal run with no dates on record"
+ },
+ {
+  "orig_row": 1560,
+  "title": "A la Buena Memoria de Mateo Aleman Autor de El Picaro Guzman de Alfarache",
+  "field": "creators",
+  "value": "Mateo Alemán",
+  "note": "Author confirmed by Sultana, Dec 23"
+ },
+ {
+  "orig_row": 1538,
+  "title": "9800100385",
+  "field": "title",
+  "value": "Title unknown (ISBN 9800100385)",
+  "replaces": "9800100385",
+  "note": "The title field held only an ISBN-10 (980 = Venezuela); the book needs checking on the shelf"
  }
 ]
