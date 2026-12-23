@@ -131,6 +131,8 @@
 1478,Classics Ebro,year,,Various years,Multi-volume set or journal run with no dates on record
 1530,Revista del Occidente,year,,Various years,Multi-volume set or journal run with no dates on record
 1532,Lirica Hispana,year,,Various years,Multi-volume set or journal run with no dates on record
+1560,A la Buena Memoria de Mateo Aleman Autor de El Picaro Guzman de Alfarache,creators,,Mateo Alemán,"Author confirmed by Sultana, Dec 23"
+1538,9800100385,title,9800100385,Title unknown (ISBN 9800100385),The title field held only an ISBN-10 (980 = Venezuela); the book needs checking on the shelf
 151,El Correo de Euclides,year,,2006,Year(s) taken from the description
 319,Miscelánea Comillas,year,,1947–1950,Year(s) taken from the description
 457,Romanica,year,,1977,Year(s) taken from the description
@@ -170,9 +172,9 @@
 1531,La Formación del Estado Nacional,creators,,Author unknown,Placeholder
 1532,Lirica Hispana,creators,,Various authors,Placeholder
 1536,Bibliografia de A. Rodrigues-Moñino,creators,,Various authors,Placeholder
-1538,9800100385,creators,,Author unknown,Placeholder
-1538,9800100385,publisher,,Publisher unknown,Placeholder
-1538,9800100385,year,,Date unknown,Placeholder
+1538,Title unknown (ISBN 9800100385),creators,,Author unknown,Placeholder
+1538,Title unknown (ISBN 9800100385),publisher,,Publisher unknown,Placeholder
+1538,Title unknown (ISBN 9800100385),year,,Date unknown,Placeholder
 1540,Actas del Septimo Congreso de la Asociación International de Hispanistas,creators,,Various authors,Placeholder
 1541,Boletin de la Fundación de Federico Garcia Lorca,creators,,Various authors,Placeholder
 1546,Poetry Jan 2006,creators,,Various authors,Placeholder
@@ -182,7 +184,6 @@
 1553,Van Goor's klein Noors woordenboek,year,,Date unknown,Placeholder
 1556,Hispanic Notes and Monographs - Translations from Hispanic Poets,creators,,Various authors,Placeholder
 1558,Norte - Revista Hispana de Amsterdam,creators,,Various authors,Placeholder
-1560,A la Buena Memoria de Mateo Aleman Autor de El Picaro Guzman de Alfarache,creators,,Author unknown,Placeholder
 1560,A la Buena Memoria de Mateo Aleman Autor de El Picaro Guzman de Alfarache,publisher,,Publisher unknown,Placeholder
 1560,A la Buena Memoria de Mateo Aleman Autor de El Picaro Guzman de Alfarache,year,,Date unknown,Placeholder
 1561,Leon Felipe,creators,,Various authors,Placeholder

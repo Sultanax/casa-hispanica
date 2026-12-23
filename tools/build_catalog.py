@@ -29,7 +29,7 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
 SHEET = "Cleaned catalog"
-FIELD = {"creators": "c", "publisher": "p", "year": "y"}
+FIELD = {"title": "t", "creators": "c", "publisher": "p", "year": "y"}
 
 PLACEHOLDER_AUTHORS = ("Author unknown", "Various authors")
 EDITION_SUFFIX = re.compile(r"\s*\((Spanish|German|English|French|Portuguese|Catalan|Italian) Edition\)")
@@ -151,7 +151,8 @@ def build(xlsx):
         if r["est"]:
             book["e"] = 1
         books.append(book)
-    books.sort(key=lambda b: sort_key(b["t"]))
+    # Titles that start with a number go after the alphabetical ones
+    books.sort(key=lambda b: (b["t"][:1].isdigit(), int(re.match(r"\d*", b["t"]).group() or 0), sort_key(b["t"])))
     return books, log
 
 

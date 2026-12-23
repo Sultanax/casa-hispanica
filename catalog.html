@@ -31,25 +31,56 @@
     <section class="cathead">
       <div class="wrap">
         <h1>Catalog</h1>
-        <p id="catintro"></p>
 
         <form class="controls" role="search" action="catalog.html" method="get">
           <div>
             <label class="big" for="q">Search by title, author, publisher or year</label>
             <input id="q" name="q" type="search" placeholder="Try Galdós, Castalia or 1927" autocomplete="off">
           </div>
-          <div>
-            <label class="big" for="sort">Sort by</label>
-            <select id="sort" name="sort">
-              <option value="title">Title, A to Z</option>
-              <option value="author">Author, A to Z</option>
-              <option value="oldest">Year, oldest first</option>
-              <option value="newest">Year, newest first</option>
-            </select>
-          </div>
+          <button type="button" class="btn filter-btn" id="openFilters" aria-haspopup="dialog">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><path d="M3 5h14M6 10h8M9 15h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Sort and filter<span class="badge" id="filterBadge" hidden></span>
+          </button>
         </form>
+        <p class="active" id="activeFilters" hidden></p>
 
-        <div class="chips" role="group" aria-label="Filter by year published" id="chips"></div>
+        <dialog id="filters" aria-labelledby="filtersTitle">
+          <form method="dialog" class="sheet">
+            <div class="sheet-head">
+              <h2 id="filtersTitle">Sort and filter</h2>
+              <button type="submit" class="icon-btn" aria-label="Close">✕</button>
+            </div>
+            <div class="sheet-body">
+              <fieldset>
+                <legend>Sort by</legend>
+                <label class="radio"><input type="radio" name="sort" value="title"> Title, A to Z</label>
+                <label class="radio"><input type="radio" name="sort" value="author"> Author, A to Z</label>
+                <label class="radio"><input type="radio" name="sort" value="oldest"> Year, oldest first</label>
+                <label class="radio"><input type="radio" name="sort" value="newest"> Year, newest first</label>
+              </fieldset>
+              <fieldset>
+                <legend>Year published</legend>
+                <div class="histogram" id="histogram" aria-hidden="true"></div>
+                <div class="range">
+                  <input type="range" id="fromRange" aria-label="Earliest year">
+                  <input type="range" id="toRange" aria-label="Latest year">
+                </div>
+                <div class="years">
+                  <label>From<input type="number" id="fromYear" inputmode="numeric"></label>
+                  <span aria-hidden="true">to</span>
+                  <label>To<input type="number" id="toYear" inputmode="numeric"></label>
+                </div>
+                <p class="range-count" id="rangeCount"></p>
+                <label class="check"><input type="checkbox" id="noDate" checked> Include books with no date</label>
+              </fieldset>
+            </div>
+            <div class="sheet-foot">
+              <button type="button" class="link-btn" id="clearFilters">Clear all</button>
+              <button type="submit" class="btn" id="showResults">Show results</button>
+            </div>
+          </form>
+        </dialog>
+
         <div class="meta"><span id="count" aria-live="polite"></span></div>
 
         <table class="cat">
